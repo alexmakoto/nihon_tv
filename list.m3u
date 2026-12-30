@@ -23,4 +23,4 @@ https://fujitv4.mov3.co/hls/fujitv.m3u8
 #EXTINF:-1 group-title="Tokyo" tvg-id="SakuramboTV.jp" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/SAY_logo_2005.svg",さくらんぼテレビ
 https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
 #EXTINF:-1 group-title="Tokyo" ,さくらんぼテレビ2
-https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
+https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/hevc_1080_high/stream.m3u8
