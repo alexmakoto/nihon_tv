@@ -7,7 +7,7 @@ https://ntv5.mov3.co/hls/ntv.m3u8
 #EXTINF:-1 tvg-id="TVAsahi.jp" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/TV_Asahi_Logo.svg/2560px-TV_Asahi_Logo.svg.png",テレビ朝日
 #EXTVLCOPT:http-referrer=https://mov3.co/
 https://tvasahi.mov3.co/hls/tvasahi.m3u8
-#EXTINF:-1 tvg-id="YTV.jp" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/YTS2024.svg",山形テレビ
+#EXTINF:-1 tvg-id="YamagataTelevisionSystem.jp" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/YTS2024.svg",山形テレビ
 https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/hevc_1080_high/stream.m3u8
 #EXTINF:-1 tvg-id="TBS.jp" tvg-language="Japanese" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/otd/logo-7fe3-061-400x400.png",TBS
 #EXTVLCOPT:http-referrer=https://mov3.co/
@@ -18,5 +18,5 @@ https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
 #EXTINF:-1 tvg-id="FujiTV.jp" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/6/65/Fuji_TV_Logo.svg/1049px-Fuji_TV_Logo.svg.png",フジテレビ
 #EXTVLCOPT:http-referrer=https://mov3.co/
 https://fujitv4.mov3.co/hls/fujitv.m3u8
-#EXTINF:-1 tvg-id="SakuramboTV.jp" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/SAY_logo_2005.svg",さくらんぼテレビ
+#EXTINF:-1 tvg-id="SakuranboTV.jp" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/SAY_logo_2005.svg",さくらんぼテレビ
 https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/hevc_1080_high/stream.m3u8
